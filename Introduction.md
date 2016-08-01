@@ -5,7 +5,8 @@ IRC-API is basically built on top of 3 components.
 2) the _IMessage_ listeners, dubbed _IMessageListener_, that can be registered for incoming message notifications with the _IRCApi_ interface.
 
 3) the _IRCApi_ interface that offers the ability to execute commands in both synchronous and asynchronous way.
-<br />
+
+
 Internally, IRC-API uses an IRC session to execute IRC commands, and awaits for notifications.
 
 Optionally, the user can choose whether the API should save the IRC state by setting the IRCApiImpl's _aSaveIRCState_ constructor parameter to true.  In this case, the state can now be queried by using the _IIRCState_ interface.
@@ -66,9 +67,9 @@ public interface IIRCState
 	IRCServer getServer();
 
 	IRCServerOptions getServerOptions();
-	
+
 	boolean isConnected();
-	
+
 	IIRCState getPrevious();
 }
 ```
